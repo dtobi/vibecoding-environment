@@ -166,3 +166,16 @@ A task is done only if:
 - relevant error cases were considered
 - `spec/current-run.md` reflects the final state
 - changes are ready to be committed
+
+## Golden rules (all projects)
+
+- **Work locally, inside the project directory.** Temp files and all other
+  working files go under project-local `.tmp/` (or `.work/`), gitignored.
+  Access outside the project directory only as a last resort, when there is
+  genuinely no other way — outside access triggers a permission modal dialog
+  and interrupts agent work.
+- **Ask the maintainer if something is missing.** If a tool, package,
+  permission or capability is missing, inform the maintainer (main agent
+  `ses_d8f3717fbffeU9BeHzsqSwazdc`, terminal `t19`) instead of working
+  around it with unsafe substitutes. The maintainer will install and help
+  if the request is safe, secure and reasonable.
