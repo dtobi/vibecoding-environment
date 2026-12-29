@@ -175,7 +175,9 @@ A task is done only if:
   genuinely no other way — outside access triggers a permission modal dialog
   and interrupts agent work.
 - **Ask the maintainer if something is missing.** If a tool, package,
-  permission or capability is missing, inform the maintainer (main agent
-  `ses_d8f3717fbffeU9BeHzsqSwazdc`, terminal `t19`) instead of working
-  around it with unsafe substitutes. The maintainer will install and help
-  if the request is safe, secure and reasonable.
+  permission or capability is missing, inform the maintainer for your
+  platform (Mac: `ses_d8f3717fbffeU9BeHzsqSwazdc`; Windows: the main
+  Windows maintenance agent, terminal `t19`) instead of working around
+  it with unsafe substitutes. If the maintainer is not available, contact
+  any maintainer in the Maintenance Space. The maintainer will install
+  and help if the request is safe, secure and reasonable.
