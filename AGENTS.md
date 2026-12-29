@@ -176,8 +176,8 @@ A task is done only if:
   and interrupts agent work.
 - **Ask the maintainer if something is missing.** If a tool, package,
   permission or capability is missing, inform the maintainer for your
-  platform (Mac: `ses_d8f3717fbffeU9BeHzsqSwazdc`; Windows: the main
-  Windows maintenance agent, terminal `t19`) instead of working around
+  platform (Windows: main agent `ses_d8f3717fbffeU9BeHzsqSwazdc`,
+  terminal `t19`; Mac: `100.110.149.38/t11`) instead of working around
   it with unsafe substitutes. If the maintainer is not available, contact
   any maintainer in the Maintenance Space. The maintainer will install
   and help if the request is safe, secure and reasonable.
